@@ -10,6 +10,7 @@
 | `docs/methods.md` | Per tool: algorithm, assumptions, validation as measured, references |
 | `docs/img/` | Screenshots used by the README (from `scripts/screenshots.py --shots`) |
 | `run_web.py` | Start the web app on http://127.0.0.1:8273 |
+| `app.sh`, `start.sh`, `stop.sh` | Start/stop the web app in the background (`./app.sh start\|stop\|status\|restart [--port N] [--open]`; pid, port and log in `.run/`, git-ignored); first start creates `.venv` if needed |
 | `pyproject.toml`, `requirements*.txt` | Packaging and pinned dependencies (numpy, scipy, scikit-image, scikit-learn, FastAPI) |
 
 ## Package `emkit/`
